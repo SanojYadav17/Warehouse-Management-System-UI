@@ -4,9 +4,9 @@ Warehouse Management System web client built with **React + TypeScript + Vite**,
 
 ## Documentation & Repositories
 
-- UI Repository: https://github.com/SanojYadav17/Warehouse-Management-System-UI
-- API Repository: https://github.com/SanojYadav17/Warehouse-Management-System-API
-- Backend setup & API instructions: [API README](https://github.com/SanojYadav17/Warehouse-Management-System-API/blob/main/README.md)
+- Frontend Repository (UI): https://github.com/SanojYadav17/Warehouse-Management-System-UI
+- Backend Repository (API): https://github.com/SanojYadav17/Warehouse-Management-System-API
+- Backend setup & API instructions: [../wms-api/README.md](../wms-api/README.md)
 - Architecture, brief interpretation, and 7-day chart definition: [DESIGN.md](./DESIGN.md)
 - AI workflow and verification log: [AI_USAGE.md](./AI_USAGE.md)
 
